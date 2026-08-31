@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1e1b4b;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-modern {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+/* Subtle fabric & paper textured background */
+.bg-lavender-canvas {
+  background-color: #988ec5;
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(255, 255, 255, 0.22) 0px, transparent 50%),
+    radial-gradient(at 85% 25%, rgba(139, 92, 246, 0.28) 0px, transparent 50%),
+    radial-gradient(at 30% 80%, rgba(238, 222, 255, 0.35) 0px, transparent 60%),
+    radial-gradient(at 80% 85%, rgba(91, 74, 150, 0.3) 0px, transparent 55%),
+    repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(255, 255, 255, 0.02) 3px, rgba(255, 255, 255, 0.02) 6px),
+    repeating-linear-gradient(90deg, transparent, transparent 3px, rgba(0, 0, 0, 0.015) 3px, rgba(0, 0, 0, 0.015) 6px);
+  background-attachment: fixed;
+}
+
+/* Glassmorphism Cards matching the reference image */
+.glass-card {
+  background: rgba(255, 255, 255, 0.32);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 16px 36px -6px rgba(45, 30, 85, 0.16), 0 4px 12px rgba(45, 30, 85, 0.08);
+}
+
+.glass-card-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.44);
+  transform: translateY(-4px);
+  box-shadow: 0 24px 44px -8px rgba(45, 30, 85, 0.22), 0 8px 18px rgba(45, 30, 85, 0.12);
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 14px rgba(45, 30, 85, 0.1);
+}
+
+.glass-pill-solid {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid #ffffff;
+  color: #3b2d6a;
+  box-shadow: 0 6px 18px rgba(45, 30, 85, 0.14);
+}
+
+.glass-pill-dark {
+  background: rgba(43, 31, 78, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(26, 16, 56, 0.3);
+}
+
+/* Reference image style progress bar */
+.skill-bar-track {
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 2px 4px rgba(45, 30, 85, 0.1);
+}
+
+.skill-bar-fill {
+  background: linear-gradient(90deg, #ffffff 0%, rgba(255, 255, 255, 0.95) 100%);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.6);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #877cb8;
+}
+::-webkit-scrollbar-thumb {
+  background: #b6abd9;
+  border-radius: 9999px;
+  border: 2px solid #877cb8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff;
+}
+
